@@ -26,7 +26,7 @@
 
 | 语言 | IDE | 最新版本 | 更新时间 | 平台 | 亮点 |
 |------|-----|---------|---------|------|------|
-| Python | [WinPython](https://winpython.github.io) | 2026-04 | 2026-10-27 | Windows | 便携免安装，数据科学选 **free** 版，只学基础选 **slim** 版 |
+| Python | [WinPython](https://winpython.github.io) | 2026-05 | 2026-12-21 | Windows | 便携免安装，数据科学选 **free** 版，只学基础选 **slim** 版 |
 | Python | [Thonny](https://thonny.org) | 5.0.1 | 2026-10-28 | Win/Mac/Linux | Python 官方推荐，逐行执行可视化变量，零配置 |
 
 
@@ -50,8 +50,8 @@
 
 | 语言 | IDE | 最新版本 | 更新时间 | 平台 | 亮点 |
 |------|-----|---------|---------|------|------|
+| Racket | [Racket](https://racket-lang.org) | 9.4 | 2026-12-26 | Win/Mac/Linux | SICP/函数式编程首选，自带 DrRacket，教学语言分级 |
 | Processing | [Processing](https://processing.org) | 4.5.8 | 2026-11-24 | Win/Mac/Linux | 创意编程/可视化艺术首选，5 行代码画动画，即时反馈 |
-| Racket | [Racket](https://racket-lang.org) | 9.3 | 2026-08-13 | Win/Mac/Linux | SICP/函数式编程首选，自带 DrRacket，教学语言分级 |
 | Pascal | [Lazarus](https://www.lazarus-ide.org) | 4.8 | 2026-06-11 | Win/Mac/Linux | Delphi 开源替代，可视化窗体设计器，自带 Free Pascal 编译器 |
 
 **适用场景：**
@@ -266,13 +266,15 @@
 
 ## 更新状态
 
-> 🤖 最后自动检查: 2026-12-20 15:10 UTC
+> 🤖 最后自动检查: 2026-12-27 15:59 UTC
 
 > 以下状态由自动化脚本每日更新。  
 > ⚠️ = 超过 12 个月未更新；✅ = 活跃维护中
 
 | 项目 | 最后活跃 | 状态 |
 |------|---------|------|
+| Racket | 2026-12-26 | ✅ |
+| WinPython | 2026-12-21 | ✅ |
 | VS Code | 2026-12-19 | ✅ |
 | IntelliJ IDEA CE | 2026-12-17 | ✅ |
 | nano | 2026-12-17 | ✅ |
@@ -286,11 +288,9 @@
 | NetBeans | 2026-11-12 | ✅ |
 | Red Panda C++ | 2026-10-31 | ✅ |
 | Thonny | 2026-10-28 | ✅ |
-| WinPython | 2026-10-27 | ✅ |
 | 小龙 Dev-C++ | 2026-09-28 | ✅ |
 | BlueJ | 2026-09-04 | ✅ |
 | Emacs | 2026-08-24 | ✅ |
-| Racket | 2026-08-13 | ✅ |
 | Lazarus | 2026-06-11 | ✅ |
 | Android Studio | 2026-06-04 | ✅ |
 | PyCharm CE | 2026-06-04 | ✅ |
